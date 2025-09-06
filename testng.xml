@@ -1,0 +1,31 @@
+
+<suite name="FoodDeliveryAutomationSuite" verbose="1" parallel="false">
+
+    <!-- ============================= -->
+    <!-- Complete Food Delivery API Tests -->
+    <!-- ============================= -->
+    <test name="FoodDeliveryAPITests">
+
+        <classes>
+            <!-- 1. User management first -->
+            <class name="tests.UserTests"/>
+
+            <!-- 2. Restaurant details -->
+            <class name="tests.RestaurantTests"/>
+
+            <!-- 3. Menu items and availability -->
+            <class name="tests.MenuTests"/>
+
+            <!-- 4. Orders: create, modify, cancel -->
+            <class name="tests.OrderTests"/>
+
+            <!-- 5. Payment processing -->
+            <class name="tests.PaymentTests"/>
+
+            <!-- 6. Delivery tracking -->
+            <class name="tests.DeliveryTests"/>
+        </classes>
+
+    </test>
+
+</suite>

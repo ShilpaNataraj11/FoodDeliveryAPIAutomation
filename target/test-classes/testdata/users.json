@@ -1,0 +1,14 @@
+[
+  {
+    "name": "John Doe",
+    "email": "john.doe@example.com",
+    "password": "Password123",
+    "phone": "9998887777"
+  },
+  {
+    "name": "Jane Smith",
+    "email": "jane.smith@example.com",
+    "password": "Password123",
+    "phone": "9998887778"
+  }
+]

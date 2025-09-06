@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Leanne's Pizzeria",
+    "address": "123 Main St, Cityville",
+    "phone": "123-456-7890",
+    "cuisine": "Italian",
+    "rating": 4.5
+  },
+  {
+    "id": 2,
+    "name": "Bob's Burger House",
+    "address": "456 Elm St, Townsville",
+    "phone": "987-654-3210",
+    "cuisine": "American",
+    "rating": 4.2
+  },
+  {
+    "id": 3,
+    "name": "Sushi World",
+    "address": "789 Oak St, Villagetown",
+    "phone": "555-111-2222",
+    "cuisine": "Japanese",
+    "rating": 4.7
+  }
+]
